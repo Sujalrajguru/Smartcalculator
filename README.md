@@ -3,7 +3,7 @@
 A beginner-friendly command-line calculator built with Python.
 
 This project was created to practice Python programming, Linux/WSL,
-Git, GitHub, loops, functions, input validation, file handling,
+Git, GitHub, loops, functions, file handling, input validation,
 and error handling.
 
 ## ✨ Features
@@ -19,8 +19,8 @@ and error handling.
 - Clear history
 - Input validation
 - Error handling
-- Menu-driven interface
-- Runs continuously until the user chooses Exit
+- Continuous menu loop
+- Exit option
 
 ## 🛠️ Technologies
 
@@ -32,8 +32,67 @@ and error handling.
 ## 📁 Project Structure
 
 ```text
-smart-calculator/
+Smartcalculator/
 │
 ├── calculator.py
 ├── history.txt
 └── README.md
+```
+
+## ▶️ How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Enter the project directory
+
+```bash
+cd Smartcalculator
+```
+
+### 3. Run the calculator
+
+```bash
+python3 calculator.py
+```
+
+## 🧠 What I Learned
+
+While building this project, I practiced:
+
+- Variables and data types
+- User input
+- Conditional statements
+- Loops
+- Functions
+- File handling
+- Exception handling
+- Mathematical operations
+- Input validation
+- Linux/WSL commands
+- Git and GitHub
+
+## 📚 Learning Purpose
+
+This project is part of my Python learning journey.
+
+The goal was not just to build a calculator, but to understand how
+a programming project is structured, documented, version-controlled,
+and shared using GitHub.
+
+## 🚀 Future Improvements
+
+- Add percentage calculation
+- Add trigonometric functions
+- Add logarithm
+- Add a graphical user interface
+- Add automated tests
+- Improve the history system
+- Improve input validation
+
+## 👨‍💻 Author
+
+Sujal
